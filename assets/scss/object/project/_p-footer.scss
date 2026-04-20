@@ -1,0 +1,84 @@
+@use "../../global" as *;
+
+.p-footer__container {
+    display: grid;
+    grid-column: 1fr;
+    grid-template-rows: repeat(3, fit-content);
+    row-gap: 72px;
+}
+
+.p-footer__nav {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-between;
+
+    @include mq(sp) {
+        grid-template-columns: 1fr;
+          row-gap: 48px;
+         }
+}
+
+.p-footer__nav-title {
+    font-size: rm(20);
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    font-family: $ff-en;
+    position: relative;
+
+
+    &::before {
+        content: '';
+        width: 72px;
+        height: 1px;
+        background-color: #fff;
+        position: absolute;
+        bottom: -8px;
+        left: 0;
+    }
+    
+}
+
+.p-footer__nav-list {
+    display: flex;
+    flex-direction: column;
+    row-gap: rm(8);
+}
+
+.p-footer__link {
+    a {
+    font-size: rm(16);
+    font-weight: 500;
+    line-height: 1.5;
+    }
+}
+
+.p-footer__sns {
+    display: flex;
+    column-gap: rm(23);
+    align-items: center;
+
+    li i {
+        font-size: rm(24);
+    }
+}
+
+.p-footer__copy {
+    font-size: rm(12);
+    font-weight: 700;
+    line-height: 1.5;
+
+    & + p {
+        margin-top: 16px;
+    }
+}
+
+.p-footer__copyright {
+    small {
+        font-size: rm(10);
+        font-weight: 500;
+        line-height: 1.5;  
+    }
+}
+
+

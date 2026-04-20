@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- meta情報 -->
+    <title>Rich Life(リッチライフ)家具家電レンタル・サブスク</title>
+    <meta name="description" content="暮らす』を自由に、軽やかに・循環可能な社会の実現・彩のある豊な暮らしの実現・自分らしさを見つける場を創る" />
+
+    <!-- ogp -->
+    <meta property="og:url" content="" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Rich Life(リッチライフ)家具家電レンタル・サブスク" />
+    <meta property="og:description" content="暮らす』を自由に、軽やかに・循環可能な社会の実現・彩のある豊な暮らしの実現・自分らしさを見つける場を創る" />
+    <meta property="og:site_name" content="Rich Life(リッチライフ)" />
+    <meta property="og:image" content="./assets/img/OGP.png" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta name="twitter:card" content="./assets/img/OGP.png" />
+    <meta name="twitter:description" content="暮らす』を自由に、軽やかに・循環可能な社会の実現・彩のある豊な暮らしの実現・自分らしさを見つける場を創る" />
+    <meta name=”robots” content=”noindex,nofollow”>
+
+    <!-- favicon -->
+    <link rel="icon" href="./assets/img/favicon.ico" type="image/svg+xml" />
+    <!-- <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" sizes="180x180">
+	  <link rel="icon" href="./assets/img/android-icon.png" sizes="192x192"> -->
+
+      <!-- fontAwasome -->
+    <script src="https://kit.fontawesome.com/91f1142cd5.js" crossorigin="anonymous"></script>
+
+    <!-- google-font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- css -->
+    <link rel="stylesheet" href="./assets/css/lib/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./assets/scss/style.css?ver1.0" />
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+
+  <body>
+		<header class="p-header">
+			<div class="p-header__inner">
+				<a href="" class="p-header__logo">
+          <picture>
+            <source media="(min-width: 375px)" srcset="./assets/img/logo.png" >
+            <img src="./assets/img/logo.png" alt="" width="113" height="46" >
+          </picture>
+        </a>
+				<nav class="p-header__nav">
+					<ul class="p-header__list --nav-left">
+						<li class="p-header__list-item mega-menu" mega-menu="#menu-kagu"><a href="">家具</a></li>
+						<li class="p-header__list-item mega-menu" mega-menu="#menu-kaden"><a href="">家電</a></li>
+					
+					</ul>
+          <ul class="p-header__list --right">
+						<li class="p-header__list-item"><a href="">法人のお客様へ</a></li>
+						<li class="p-header__list-item --list-btn"><a href="">ログイン/会員登録 </a></li>
+					
+					</ul>
+          <a href="" class="p-header__icon">
+            <i class="fa-solid fa-arrow-right-to-bracket"></i>
+          </a><!-- /.p-header-icon -->
+					<a href="" class="p-header__btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+				</nav>
+			</div>
+		</header>
+		
+
+
+    <div class="c-bg-background Js-bg"></div><!-- /.p-bg-background -->
+
+    <div class="c-mega-menu Js-mega-menu" id="menu-kagu">
+      <div class="c-mega-menu__container">
+        <h3 class="c-mega-menu__title">家具</h3><!-- /.p-mega-menu__title -->
+        <div class="c-mega-menu__nav">
+          <ul class="c-mega-menu__list">
+            <li><a href="#">すべて</a></li>
+            <li><a href="#">デスク</a></li>
+            <li><a href="#">観葉植物</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+
+          <ul class="c-mega-menu__list">
+            <li><a href="#">ソファ</a></li>
+            <li><a href="#">収納用品・ケース</a></li>
+            <li><a href="#">その他家具</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+
+          <ul class="c-mega-menu__list">
+            <li><a href="#">ベッド・寝具</a></li>
+            <li><a href="#">テレビ台</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+
+          <ul class="c-mega-menu__list">
+            <li><a href="#">チェア</a></li>
+            <li><a href="#">照明</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+
+          <ul class="c-mega-menu__list">
+            <li><a href="">ダイニング</a></li>
+            <li><a href="">カーテン</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+        </div><!-- /.p-mega-menu__nav -->
+      </div><!-- /.p-mega-menu__container -->
+    </div><!-- /.p-mega-menu -->
+
+    <div class="c-mega-menu Js-mega-menu" id="menu-kaden">
+      <div class="c-mega-menu__container">
+        <h3 class="c-mega-menu__title">家電</h3><!-- /.p-mega-menu__title -->
+        <div class="c-mega-menu__nav">
+          <ul class="c-mega-menu__list">
+            <li><a href="#">すべて</a></li>
+            <li><a href="#">掃除機</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+
+          <ul class="c-mega-menu__list">
+            <li><a href="#">洗濯機</a></li>
+            <li><a href="#">AV機器</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+
+          <ul class="c-mega-menu__list">
+            <li><a href="#">冷蔵庫</a></li>
+            <li><a href="#">空調</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+
+          <ul class="c-mega-menu__list">
+            <li><a href="#">電子レンジ</a></li>
+            <li><a href="#">美容</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+
+          <ul class="c-mega-menu__list">
+            <li><a href="">テレビ</a></li>
+            <li><a href="">その他家電</a></li>
+          </ul><!-- /.p-mega-menu__list -->
+        </div><!-- /.p-mega-menu__nav -->
+      </div><!-- /.p-mega-menu__container -->
+    </div><!-- /.p-mega-menu -->
+
+
+
+    <main class="l-main">
+      <div class="p-over-content">
+      <section class="p-fv">
+          <div class="p-fv__imge">
+            <img src="./assets/img/img_main_visual.jpg" alt="">
+          </div><!-- /.p-fv__imge -->
+          <div class="p-fv__imge --delay1">
+            <img src="./assets/img/fv2.jpg" alt="">
+          </div>
+          <div class="p-fv__container">
+            <div class="p-fv__text-wrap">
+              <h2 class="p-fv__title">
+                <span>いつでもどこでも。</span>
+                <span>わたしの好きが集まる</span><span class="sp-only2">暮らし</span>
+              </h2>
+              <p class="p-fv__text">
+                <span>おうち空間を自由かつ手軽に模様替え</span>
+              </p>
+            </div>
+          </div>
+       
+      </section>
+    </div><!-- /.p-over-content -->
+
+      <section class="p-cta">
+        
+        <div class="p-cta__container">
+          <div class="p-cta__text-wrap">
+            <p class="p-cta__copy">今だけ</p><!-- /.p-cta__copy -->
+            <p class="p-cta__text">高品質でセンスのいい家具・家電を</p><!-- /.cta__text -->
+            <p class="p-cta__text --large">10%0FF価格で <br class="sp-only">レンタル できます。</p><!-- /.cta__text -->
+          </div><!-- /.p-cta__text-wrap -->
+          <div class="p-cta__btn-wrap">
+            <div class="p-cta__btn">
+              月額440円〜
+            </div>
+            <div class="p-cta__btn">
+              1ヶ月〜レンタル可能
+            </div>
+            <div class="p-cta__btn">
+              長期レンタル割引あり
+            </div>
+          </div>
+          <div class="p-cta__btn-wrap --cta-btn2">
+              <div><span>カンタン！ 3 STEP</span></div>
+              <button><a href="">今すぐ会員登録</a></button>
+          </div><!-- /.p-cta__btn-wrap -->
+        </div>
+     
+    </section>
+
+    <section class="p-benefit">
+        <div class="l-inner">
+
+          <h3 class="c-heading__Lv2"><span>Rich-Lifeがお約束する、 <br class="sp-only">5つの暮らし</span><span class="heading__en">REALIZATION</span></h3><!-- /.c-heading__title -->
+      <div class="p-benefit__card-wrap">
+       <div class="p-benefit__card">
+        <p class="p-benefit__title">reason <span>01</span></p><!-- /.p-benefit__card-title -->
+        <picture>
+          <img src="./assets/img/img_chair.png" alt="" class="p-benefit__img">
+        </picture>
+        <p class="p-benefit__text">交換・返却費が無料で「今」最適な空間を選べる</p><!-- / -->
+       </div><!-- /.p-benefit__card -->
+       <div class="p-benefit__card ">
+        <p class="p-benefit__title">reason <span>02</span></p><!-- /.p-benefit__card-title -->
+        <picture>
+          <img src="./assets/img/img_woman.png" alt="" class="p-benefit__img">
+        </picture>
+        <p class="p-benefit__text">初期コスト抑え、気軽に質の良い空間を手に入れられる</p><!-- / -->
+       </div><!-- /.p-benefit__card -->
+       <div class="p-benefit__card ">
+        <p class="p-benefit__title">reason <span>03</span></p><!-- /.p-benefit__card-title -->
+        <picture>
+          <img src="./assets/img/img_man.png" alt="" class="p-benefit__img">
+        </picture>
+        <p class="p-benefit__text">モノを持たずに引っ越しや模様替えを楽しめる</p><!-- / -->
+       </div><!-- /.p-benefit__card -->
+       <div class="p-benefit__card">
+        <p class="p-benefit__title">reason <span>04</span></p><!-- /.p-benefit__card-title -->
+        <picture>
+          <img src="./assets/img/img_earth.png" alt="" class="p-benefit__img">
+        </picture>
+        <p class="p-benefit__text">モノをなるべく捨てない、環境に優しい暮らし</p><!-- / -->
+       </div><!-- /.p-benefit__card -->
+       <div class="p-benefit__card">
+        <p class="p-benefit__title">reason <span>05</span></p><!-- /.p-benefit__card-title -->
+        <picture>
+          <img src="./assets/img/img_drink.png" alt="" class="p-benefit__img">
+        </picture>
+        <p class="p-benefit__text">本当に好きなモノに
+          囲まれる<br>
+          豊かな暮らし</p><!-- / -->
+       </div><!-- /.p-benefit__card -->
+      </div>
+    </div><!-- /.l-inner -->
+  </section>
+
+  <section class="p-banner">
+   <div class="p-banner__text-wrap">
+        <p class="p-banner__title">
+          おかげさまでRich-Life USER 総会員数
+        </p>
+        <p class="p-banner__text">
+          <span>16万人突破!</span>
+        </p>
+      </div>
+  </section>
+
+  <section class="p-voice">
+    <div class="l-inner">
+
+      <h3 class="c-heading__Lv2  --straight"><span>利用者さまの声</span><span class="heading__en">VOICE</span></h3><!-- /.c-heading__title -->
+  <div class="p-voice__card-wrap">
+   <div class="p-voice__card">
+    <p class="p-voice__copy">REVIEW <span>01</span></p><!-- /.p-benefit__card-title -->
+    <picture>
+      <img src="./assets/img/img_woman.jpg" alt="" class="p-voice__img">
+    </picture>
+    <div class="p-voice__text-wrap">
+      <p class="p-voice__title"><span>センスのいい家具で</span><span>ワンランク上のお部屋に</span></p><!-- /.p-voice__title -->
+      <p class="p-voice__text">必要なときにだけ借りることができるコンセプトに魅力を感じて利用。
+        レンタルできる家具はどれもセンスが良いので、ハズレがありません。そしてRich-Lifeの家具をお迎えしたことで、いつものおうち空間がワンランク上の部屋になって本当にうれしいです。
+        今ではシーズンごとに家具のテイストを変えるのが楽しみになっています。</p><!-- / -->
+      <p class="p-voice__desc">20代女性・XXXX子さん</p><!-- /.p-voice__desc -->
+    </div><!-- /.p-voice__text-wrap -->
+   </div><!-- /.p-benefit__card -->
+   <div class="p-voice__card --delay1">
+    <p class="p-voice__copy">REVIEW<span>02</span></p><!-- /.p-benefit__card-title -->
+    <picture>
+      <img src="./assets/img/img_parent_child.jpg" alt="" class="p-voice__img">
+    </picture>
+    <div class="p-voice__text-wrap">
+      <p class="p-voice__title"><span>家具家電を汚した時の</span><span>レンタル保証がうれしい。</span></p><!-- /.p-voice__title -->
+      <p class="p-voice__text">家具のレンタルに興味はあったものの、小さい子どもがいるので家具・家電を汚してしまった時のことが心配でなかなか踏み切れずにいました。ですがRich-Lifeは家具を汚したときの保証があるので安心して利用できています。以前子供がソファーに飲み物をこぼしてしまったのですが無料で交換してくれてとても助かりました。</p><!-- / -->
+      <p class="p-voice__desc">30代女性・XXXX子さん</p><!-- /.p-voice__desc -->
+    </div><!-- /.p-voice__text-wrap -->
+   </div><!-- /.p-benefit__card -->
+   <div class="p-voice__card --delay2">
+    <p class="p-voice__copy">REVIEW<span>03</span></p><!-- /.p-benefit__card-title -->
+    <picture>
+      <img src="./assets/img/img_room.jpg" alt="" class="p-voice__img">
+    </picture>
+    <div class="p-voice__text-wrap">
+    <p class="p-voice__title"><span>本当に好きなモノに囲まれる</span><span>豊かな暮らしを。</span></p><!-- /.p-voice__title -->
+    <p class="p-voice__text">子どもが巣立ち、これからは必要最小限でかつ品質の良いお気に入りのモノたちに囲まれた生活をしたいと思っていました。でもいきなり購入するのは気が引ける、と思っていたところこちらのサービスを見つけました。月額440円〜利用できますので色々試しながらこれからの自分たちに合った家具・家電を探しています。</p><!-- / -->
+    <p class="p-voice__desc">50代女性・XXXX子さん</p><!-- /.p-voice__desc -->
+  </div><!-- /.p-voice__text-wrap -->
+   </div><!-- /.p-benefit__card -->
+   
+  </div>
+</div><!-- /.l-inner -->
+</section>
+
+<section class="p-solution">
+  <div class="p-solution__bg js-parallax">
+    <img src="./assets/img/img_background.jpg" alt="">
+  </div><!-- /.p-feature__bg -->
+      <div class="l-inner">
+        <h3 class="c-heading__Lv2"><span>こんなことでお悩みではないですか？</span><span class="heading__en">SOLUTION</span></h3><!-- /.c-heading__title -->
+  <div class="p-solution__container">
+   <div class="p-solution__item">
+    <span></span><p class="p-solution__text">しっくりくる家具を選びたい。でもいきなり買うのは自信がない</p><!-- /.p-solution__text -->
+   </div><!-- /.p-solution__item -->
+   <div class="p-solution__item">
+    <span></span><p class="p-solution__text">引っ越しのたびに物を持っていることが大きな負担である。</p><!-- /.p-solution__text -->
+   </div><!-- /.p-solution__item -->
+   <div class="p-solution__item">
+    <span></span><p class="p-solution__text">きちんとした家具を使いたいけど、予算的に負担が大きい</p><!-- /.p-solution__text -->
+   </div><!-- /.p-solution__item -->
+   <div class="p-solution__item-wrap">
+   <div class="p-solution__item --item-half">
+    <span></span><p class="p-solution__text">新しい商品が出たら買い換えたい</p><!-- /.p-solution__text -->
+   </div><!-- /.p-solution__item -->
+   <div class="p-solution__item --item-half">
+    <span></span><p class="p-solution__text">模様替えをもっと楽しみたい</p><!-- /.p-solution__text -->
+   </div><!-- /.p-solution__item -->
+  </div><!-- /.p-solution__item-wrap -->
+   <div class="p-solution__item">
+    <span></span><p class="p-solution__text">モノを捨てない、環境に優しい暮らしを楽しみながらしたい</p><!-- /.p-solution__text -->
+   </div><!-- /.p-solution__item -->
+  </div>
+</div><!-- /.l-inner -->
+
+</section>
+
+<section class="p-realization">
+
+  <div class="l-inner">
+  <div class="p-realization__head">
+    <h2 class="p-realization__head-title">Rich-Lifeの家具・家電レンタルサービスはそんな理想の暮らしをご提供いたします。</h2><!-- / -->
+  </div><!-- /.p-realization__head -->
+  </div>
+  
+    <h3 class="c-heading__Lv2"><span>Rich-Lifeで叶える、</span><br class="sp-only"> 理想の暮らし紹介<span class="heading__en">REALIZATION</span></h3><!-- /.c-heading__title -->
+<div class="p-realization__container">
+  <div class="l-inner">
+  <div class="p-realization__top">
+    <div class="p-realization__image img-container1">
+      <p class="p-realization__copy">SCENE 01</p><!-- / -->
+      <picture>
+        <img src="./assets/img/img_main_scene01.jpg" alt="" class="img-base1">
+      </picture>
+      <div class="img-magnifier1">
+        <img src="./assets/img/img_main_scene01.jpg" alt="">
+      </div>
+    </div><!-- / -->
+    <div class="p-realization__content-wrap">
+      <div class="p-realization__text-content">
+        <p class="p-realization__text-copy">「スキ」なものを際立たせた空間作りを。</p><!-- / -->
+        <div class="p-realization__text-wrap">
+          <p class="p-realization__text-title">STYLE POINT</p><!-- / -->
+          <p class="p-realization__text-text">ソファの足元にオットマンを配置すれば、カウチスタイルの出来上がり。
+            アームレスの特徴を活かして左右どちらにでも足を降ろしやすいので、楽な姿勢を見つけてみて。</p><!-- / -->
+        </div><!-- / -->
+        <div class="p-realization__text-wrap">
+          <p class="p-realization__text-title">ONE POINT ADVICE</p><!-- / -->
+          <p class="p-realization__text-text">モバイルプロジェクターをサイドテーブルに置いて、足を伸ばした状態でゆったりと映画を楽むのはどうでしょう。Rich-Lifeではターンテーブルやスピーカーなどの音楽 家電も取り扱っています。 </p><!-- / -->
+        </div><!-- / -->
+      </div><!-- / -->
+
+      <div class="p-realization__image-content">
+        <picture class="p-realization__image1 p-realization__imageItem">
+          <img src="./assets/img/img_man.jpg" alt="">
+        </picture>
+        <picture class="p-realization__image2 p-realization__imageItem">
+          <img src="./assets/img/img_projector.jpg" alt="">
+        </picture>
+        
+      </div><!-- / -->
+    </div><!-- / -->
+
+  </div><!-- / -->
+
+  <div class="p-realization__bottom">
+    <p class="p-realization-desc">使用している家具・家電 <span>LINE UP</span></p><!-- / -->
+    <div class="p-realization__card-wrap">
+      <div class="p-realization__card">
+        <picture>
+          <img src="./assets/img/img_speaker.jpg" alt="">
+        </picture>
+        <div class="p-realization__card-textbox">
+          <p class="p-realization__card-title">House of Speaker</p><!-- / -->
+          <p class="p-realization__card-text">Rich Black</p><!-- / -->
+        </div><!-- / -->
+        
+      </div><!-- / -->
+
+      <div class="p-realization__card">
+        <picture>
+          <img src="./assets/img/img_projector.jpg" alt="">
+        </picture>
+        <div class="p-realization__card-textbox">
+          <p class="p-realization__card-title">Mobile Projector</p><!-- / -->
+          <p class="p-realization__card-text">Silver</p><!-- / -->
+        </div><!-- / -->
+        
+      </div><!-- / -->
+
+      <div class="p-realization__card">
+        <picture>
+          <img src="./assets/img/img_roomsofa.jpg" alt="">
+        </picture>
+        <div class="p-realization__card-textbox">
+          <p class="p-realization__card-title">Couch Sofa</p><!-- / -->
+          <p class="p-realization__card-text">1P</p><!-- / -->
+        </div><!-- / -->
+        
+      </div><!-- / -->
+    </div><!-- /.p- -->
+  </div><!-- /.p- -->
+
+</div>
+</div><!-- /.l-inner -->
+
+
+<div class="p-realization__container ">
+  <div class="l-inner">
+  <div class="p-realization__top">
+    <div class="p-realization__image img-container2">
+      <p class="p-realization__copy">SCENE 02</p><!-- / -->
+      <picture>
+        <img src="./assets/img/img_main_scene02.jpg" alt="" class="img-base2">
+      </picture>
+      <div class="img-magnifier2">
+        <img src="./assets/img/img_main_scene02.jpg" alt="">
+      </div>
+    </div><!-- / -->
+    <div class="p-realization__content-wrap">
+      <div class="p-realization__text-content --image-right">
+        <p class="p-realization__text-copy">季節にあった彩りを手軽に楽しむ</p><!-- / -->
+        <div class="p-realization__text-wrap">
+          <p class="p-realization__text-title">STYLE POINT</p><!-- / -->
+          <p class="p-realization__text-text">ソファの上のクッションや壁面のフレーム、ソファ横の1人掛けの椅子などをベージュ〜ブラウンのアースカラーで統一。一方で碧編の白をワゴンの上に置くことで調和をとり、全体的に落ち着いた雰囲気に。</p><!-- / -->
+        </div><!-- / -->
+        <div class="p-realization__text-wrap">
+          <p class="p-realization__text-title">ONE POINT ADVICE</p><!-- / -->
+          <p class="p-realization__text-text">お部屋のコーディネートをまとめるコツの一つとして、
+            同系色を散らして使うテクニックがあります。寒い冬の日でもどこかあたたかさと落ち着きを感じさせるベージュ〜ブラウンのアースカラーを試してみては？ </p><!-- / -->
+        </div><!-- / -->
+      </div><!-- / -->
+
+      <div class="p-realization__image-content">
+        <picture class="p-realization__image1 p-realization__imageItem  --image-left">
+          <img src="./assets/img/img_room-left.jpg" alt="">
+        </picture>
+        <picture class="p-realization__image2 p-realization__imageItem --image-left">
+          <img src="./assets/img/img_room-right.jpg" alt="">
+        </picture>
+      </div><!-- / -->
+    </div><!-- / -->
+
+  </div><!-- / -->
+
+  <div class="p-realization__bottom">
+    <p class="p-realization-desc">使用している家具・家電 <span>LINE UP</span></p><!-- / -->
+    <div class="p-realization__card-wrap">
+      <div class="p-realization__card">
+        <picture>
+          <img src="./assets/img/img_sofa.jpg" alt="">
+        </picture>
+        <div class="p-realization__card-textbox">
+          <p class="p-realization__card-title">Low Sofa</p><!-- / -->
+          <p class="p-realization__card-text">ローソファ</p><!-- / -->
+        </div><!-- / -->
+        
+      </div><!-- / -->
+
+      <div class="p-realization__card">
+        <picture>
+          <img src="./assets/img/img_table.jpg" alt="">
+        </picture>
+        <div class="p-realization__card-textbox">
+          <p class="p-realization__card-title">Mini Table</p><!-- / -->
+          <p class="p-realization__card-text">直径45cm</p><!-- / -->
+        </div><!-- / -->
+        
+      </div><!-- / -->
+
+      <div class="p-realization__card">
+        <picture>
+          <img src="./assets/img/img_room-chair.jpg" alt="">
+        </picture>
+        <div class="p-realization__card-textbox">
+          <p class="p-realization__card-title">Single Sofa</p><!-- / -->
+          <p class="p-realization__card-text">一人掛けソファ</p><!-- / -->
+        </div><!-- / -->
+        
+      </div><!-- / -->
+    </div><!-- /.p- -->
+  </div><!-- /.p- -->
+
+</div>
+</div>
+
+</section>
+
+<section class="p-cta">
+        
+  <div class="p-cta__container">
+    <div class="p-cta__text-wrap">
+      <p class="p-cta__copy">今だけ</p><!-- /.p-cta__copy -->
+      <p class="p-cta__text">高品質でセンスのいい家具・家電を</p><!-- /.cta__text -->
+      <p class="p-cta__text --large">10%0FF価格でレンタルできます。</p><!-- /.cta__text -->
+    </div><!-- /.p-cta__text-wrap -->
+    <div class="p-cta__btn-wrap">
+      <div class="p-cta__btn">
+        月額440円〜
+      </div>
+      <div class="p-cta__btn">
+        1ヶ月〜レンタル可能
+      </div>
+      <div class="p-cta__btn">
+        長期レンタル割引あり
+      </div>
+    </div>
+    <div class="p-cta__btn-wrap --cta-btn2">
+        <div><span>カンタン！ 3 STEP</span></div>
+        <button><a href="">今すぐ会員登録</a></button>
+    </div><!-- /.p-cta__btn-wrap -->
+  </div>
+
+</section>
+
+
+<section class="p-feature">
+  <div class="p-feature__bg js-parallax">
+    <img src="./assets/img/img_background_main.jpg" alt="">
+  </div><!-- /.p-feature__bg -->
+  <div class="l-inner">
+    <h3 class="c-heading__Lv2"><span>Rich-Lifeが愛される<br class="sp-only"> 4つのポイント</span><span class="heading__en">FEATURES</span></h3><!-- /.c-heading__title -->
+<div class="p-feature__container">
+
+<article class="p-feature__item">
+  <picture class="p-feature__image">
+    <img src="./assets/img/img_desk-chair.png" alt="">
+  </picture><!-- /.p-feature__image -->
+
+  <div class="p-feature__text-content">
+    <p class="p-feature__copy">point 01</p><!-- /.p-feature__text-copy -->
+    <h4 class="p-feature__desc">交 <span>換・返却が自由でカンタン</span>
+    </h4><!-- /.p-feature__desc -->
+    <p class="p-feature__text">自分の生活に最適なものを使うために時間や労力をかけて選んだにも関わらず、「思っていたのと違う」と後悔した経験はありませんか？Rich-Lifeでは家具・家電のレンタルができますので取捨選択にかける時間を大幅にカットできます。また実際に使用してみて、自分に合わないと思ったらすぐに交換・返却ができるので、手軽さゆえの心の余裕が生まれるのもポイント。</p><!-- /.p-feature__text -->
+  </div><!-- /.p-feature__text-content -->
+</article><!-- /.p-solution__item -->
+
+<article class="p-feature__item">
+  <picture class="p-feature__image">
+    <img src="./assets/img/img_subscription.png" alt="">
+  </picture><!-- /.p-feature__image -->
+
+  <div class="p-feature__text-content">
+    <p class="p-feature__copy">point 02</p><!-- /.p-feature__text-copy -->
+    <h4 class="p-feature__desc">月 <span>額定額制で返却期限なし</span>
+    </h4><!-- /.p-feature__desc -->
+    <p class="p-feature__text">1ヶ月という短期間からのレンタルが可能ですので、自分により合う家具・家電を色々試せる手軽さが最大の特徴。また、月額定額制なので費用管理がしやすいのもポイント。</p><!-- /.p-feature__text -->
+  </div><!-- /.p-feature__text-content -->
+</article><!-- /.p-solution__item -->
+
+<article class="p-feature__item">
+  <picture class="p-feature__image">
+    <img src="./assets/img/img_desk-chair.png" alt="">
+  </picture><!-- /.p-feature__image -->
+
+  <div class="p-feature__text-content">
+    <p class="p-feature__copy">point 03</p><!-- /.p-feature__text-copy -->
+    <h4 class="p-feature__desc">き <span>ちんとした品質でセンスのいいものだけをセレクト</span>
+    </h4><!-- /.p-feature__desc -->
+    <p class="p-feature__text">きちんとしたモノは自分の生活の質を向上させてくれます。生活の質は心の余裕にも繋がりますので、それが自然と自分の気持ちをも高めてくれる好循環が生まれます。またきちんとした品質でかつセンスのいいものだけを取り揃えておりますので家具・家電の善し悪しが分からないという人でも失敗が少ないのも嬉しいポイントです。</p><!-- /.p-feature__text -->
+  </div><!-- /.p-feature__text-content -->
+</article><!-- /.p-solution__item -->
+
+<article class="p-feature__item">
+  <picture class="p-feature__image">
+    <img src="./assets/img/img_family.png" alt="">
+  </picture><!-- /.p-feature__image -->
+
+  <div class="p-feature__text-content">
+    <p class="p-feature__copy">point 04</p><!-- /.p-feature__text-copy -->
+    <h4 class="p-feature__desc">ラ <span>イフステージの変化に対応</span>
+    </h4><!-- /.p-feature__desc -->
+    <p class="p-feature__text">年齢が上がるにつれてライフステージは変遷していくもの。それと同時に、そのときの暮らしにあった家具・家電のスペックが変わりますので、購入するとなると生活スタイルが変わるたびに家具・家電の入れ替えを迫られるなんてことも。でもRich-Lifeはレンタル品なので、先の心配をすることなく「今の自分に必要なモノだけ」を置いておける気楽さを手に入れられます。また、まだまだ使えるモノを廃棄するという手間や罪悪感をも払拭してくれます。</p><!-- /.p-feature__text -->
+  </div><!-- /.p-feature__text-content -->
+</article><!-- /.p-solution__item -->
+
+</div>
+</div><!-- /.l-inner -->
+
+</section>
+
+<section class="p-how-to-use">
+  <div class="l-inner">
+    <h3 class="c-heading__Lv2"><span>気軽に簡単に<br class="sp-only"> Rich-Lifeの使い方</span><span class="heading__en">HOW TO USE</span></h3><!-- /.c-heading__title -->
+<div class="p-how-to-use__card-container">
+
+<div class="p-how-to-use__card">
+  <picture class="p-how-to-use__image">
+    <img src="./assets/img/img_search.jpg" alt="">
+  </picture><!-- /.p-feature__image -->
+
+  <div class="p-how-to-use__text-wrap">
+    
+    <p class="p-how-to-use__title"><span>01</span>ネットで注文
+    </p><!-- /.p-feature__desc -->
+    <p class="p-how-to-use__text">スマホやパソコンから、商品と配送希望日を選んで、注文</p><!-- /.p-feature__text -->
+  </div><!-- /.p-feature__text-content -->
+</div><!-- /.p-solution__item -->
+
+<div class="p-how-to-use__card">
+  <picture class="p-how-to-use__image">
+    <img src="./assets/img/img_moving.jpg" alt="">
+  </picture><!-- /.p-feature__image -->
+
+  <div class="p-how-to-use__text-wrap">
+    
+    <p class="p-how-to-use__title"><span>02</span>配送・設置
+    </p><!-- /.p-feature__desc -->
+    <p class="p-how-to-use__text">専門業者がご自宅までお届け 商品の搬入は全ておまかせ</p><!-- /.p-feature__text -->
+  </div><!-- /.p-feature__text-content -->
+</div><!-- /.p-solution__item -->
+
+<div class="p-how-to-use__card">
+  <picture class="p-how-to-use__image">
+    <img src="./assets/img/img_chair.jpg" alt="">
+  </picture><!-- /.p-feature__image -->
+
+  <div class="p-how-to-use__text-wrap">
+    
+    <p class="p-how-to-use__title"><span>03</span>ご利用
+    </p><!-- /.p-feature__desc -->
+    <p class="p-how-to-use__text">購入した商品と同じように普段の生活でご利用いただけます</p><!-- /.p-feature__text -->
+  </div><!-- /.p-feature__text-content -->
+</div><!-- /.p-solution__item -->
+
+<div class="p-how-to-use__card">
+  <picture class="p-how-to-use__image">
+    <img src="./assets/img/img_room2.jpg" alt="">
+  </picture><!-- /.p-feature__image -->
+
+  <div class="p-how-to-use__text-wrap">
+    
+    <p class="p-how-to-use__title"><span>04</span>交換・返送
+    </p><!-- /.p-feature__desc -->
+    <p class="p-how-to-use__text">交換や返却の際も、搬出は専門業者に全ておまかせ ※一部地域を除く</p><!-- /.p-feature__text -->
+  </div><!-- /.p-feature__text-content -->
+</div><!-- /.p-solution__item -->
+
+
+
+</div>
+</div><!-- /.l-inner -->
+
+</section>
+
+
+<section class="p-cta">
+        
+  <div class="p-cta__container">
+    <div class="p-cta__text-wrap">
+      <p class="p-cta__copy">今だけ</p><!-- /.p-cta__copy -->
+      <p class="p-cta__text">高品質でセンスのいい家具・家電を</p><!-- /.cta__text -->
+      <p class="p-cta__text --large">10%0FF価格でレンタルできます。</p><!-- /.cta__text -->
+    </div><!-- /.p-cta__text-wrap -->
+    <div class="p-cta__btn-wrap">
+      <div class="p-cta__btn">
+        月額440円〜
+      </div>
+      <div class="p-cta__btn">
+        1ヶ月〜レンタル可能
+      </div>
+      <div class="p-cta__btn">
+        長期レンタル割引あり
+      </div>
+    </div>
+    <div class="p-cta__btn-wrap --cta-btn2">
+        <div><span>カンタン！ 3 STEP</span></div>
+        <button><a href="">今すぐ会員登録</a></button>
+    </div><!-- /.p-cta__btn-wrap -->
+  </div>
+
+</section>
+
+<section class="p-faq">
+  <div class="l-inner">
+    <h3 class="c-heading__Lv2 --straight"><span>よくある質問</span><span class="heading__en">FAQ</span></h3><!-- /.c-heading__title -->
+<div class="p-faq__list-wrap">
+
+  <dl class="p-faq__list js-details">
+    <dt class="p-faq__question js-summary">
+      <div>Q</div><p class="p-faq__title">Rich-Lifeはどんなサービスですか？ </p><!-- /.p-feature__desc -->
+   </dt><!-- /.p-feature__text-content -->
+   <dd class="p-faq__answer js-content">  <div>A</div> <p class="p-faq__text">Rich-lifeは必要なときに必要なものだけを使える家具・家電のレンタルサービスです。 </p><!-- /.p-feature__desc --></dd>
+  </dl><!-- /.p-solution__item -->
+
+<dl class="p-faq__list">
+  <dt class="p-faq__question">
+    <div>Q</div><p class="p-faq__title">レンタル期間は選べますか？ </p><!-- /.p-feature__desc -->
+ </dt><!-- /.p-feature__text-content -->
+ <dd class="p-faq__answer">  <div>A</div> <p class="p-faq__text">レンタル期間は1ヶ月からです。更新手続きは毎月自動で行いますので更新手続きは不要です。 </p><!-- /.p-feature__desc --></dd>
+</dl><!-- /.p-solution__item -->
+
+<dl class="p-faq__list">
+  <dt class="p-faq__question">
+    <div>Q</div><p class="p-faq__title">注文してから届くまでどのくらい期間がかかりますか？</p><!-- /.p-feature__desc -->
+ </dt><!-- /.p-feature__text-content -->
+ <dd class="p-faq__answer">  <div>A</div> <p class="p-faq__text">商品とお住まいの地域によりますが、約1週間ほどでお届けいたします。 </p><!-- /.p-feature__desc --></dd>
+</dl><!-- /.p-solution__item -->
+
+<dl class="p-faq__list">
+  <dt class="p-faq__question">
+    <div>Q</div><p class="p-faq__title">商品の交換は可能ですか？ </p><!-- /.p-feature__desc -->
+ </dt><!-- /.p-feature__text-content -->
+ <dd class="p-faq__answer">  <div>A</div> <p class="p-faq__text">可能でございます。マイページより交換申請手続きをお願いいたします。 </p><!-- /.p-feature__desc --></dd>
+</dl><!-- /.p-solution__item -->
+
+<dl class="p-faq__list">
+  <dt class="p-faq__question">
+    <div>Q</div><p class="p-faq__title">申込の仕方を教えてください。</p><!-- /.p-feature__desc -->
+ </dt><!-- /.p-feature__text-content -->
+ <dd class="p-faq__answer">  <div>A</div>
+   <ol class="p-faq__text-list">
+  <li>ご希望の商品を選択し、カートへ入れてください。</li>
+  <li>右上のカートボタンを押し、お届け先と支払い情報の登録をお願いいたします。</li>
+  <li>配送日を選択し、注文確定ボタンを押していただけましたら注文完了となります。</li>
+    </ol><!-- /.p-feature__desc -->
+  </dd>
+</dl><!-- /.p-solution__item -->
+
+
+
+</div>
+
+  <button class="c-main__btn">
+    <a href="">よくある質問を見る</a>
+  </button><!-- /.c-main__btn -->
+</div><!-- /.l-inner -->
+
+</section>
+
+
+    </main>
+
+    <footer class="l-footer">
+      <div class="l-inner">
+        <div class="p-footer__container">
+          <div class="p-footer__nav">
+            <div class="p-foooter__nav-item">
+              <h3 class="p-footer__nav-title">SERVICE</h3><!-- /.p-footer__nav-title -->
+            <ul class="p-footer__nav-list">
+              <li class="p-footer__link">
+                <a href="">すべて</a>
+              </li><!-- /.p-footer__link -->
+              <li class="p-footer__link">
+                <a href="">家具</a>
+              </li><!-- /.p-footer__link -->
+              <li class="p-footer__link">
+                <a href="">家電</a>
+              </li><!-- /.p-footer__link -->
+              <li class="p-footer__link">
+                <a href="">お知らせ</a>
+              </li><!-- /.p-footer__link -->
+              <li class="p-footer__link">
+                <a href="">商品の魅力・選び方記事</a>
+              </li><!-- /.p-footer__link -->
+            </ul><!-- /.p-footer__nav-list -->
+          </div><!-- /.p-foooter__nav-title -->
+
+          <div class="p-foooter__nav-item">
+            <h3 class="p-footer__nav-title">ABOUT</h3><!-- /.p-footer__nav-title -->
+          <ul class="p-footer__nav-list">
+            <li class="p-footer__link">
+              <a href="">会社概要</a>
+            </li><!-- /.p-footer__link -->
+            <li class="p-footer__link">
+              <a href="">採用情報</a>
+            </li><!-- /.p-footer__link -->
+            
+          </ul><!-- /.p-footer__nav-list -->
+        </div><!-- /.p-foooter__nav-title -->
+
+        <div class="p-foooter__nav-item">
+          <h3 class="p-footer__nav-title">SUPPORT</h3><!-- /.p-footer__nav-title -->
+        <ul class="p-footer__nav-list">
+          <li class="p-footer__link">
+            <a href="">よくある質問</a>
+          </li><!-- /.p-footer__link -->
+          <li class="p-footer__link">
+            <a href="">お問い合わせ(個人のお客様)</a>
+          </li><!-- /.p-footer__link -->
+          <li class="p-footer__link">
+            <a href="">プライバシー</a>
+          </li><!-- /.p-footer__link -->
+          <li class="p-footer__link">
+            <a href="">利用規約</a>
+          </li><!-- /.p-footer__link -->
+          <li class="p-footer__link">
+            <a href="">法人会員向け利用規約</a>
+          </li><!-- /.p-footer__link -->
+          <li class="p-footer__link">
+            <a href="">特定商取引法に基づく表記</a>
+          </li><!-- /.p-footer__link -->
+        </ul><!-- /.p-footer__nav-list -->
+      </div><!-- /.p-foooter__nav-title -->
+
+      <div class="p-foooter__nav-item">
+        <h3 class="p-footer__nav-title">CLAS BUSINESS</h3><!-- /.p-footer__nav-title -->
+      <ul class="p-footer__nav-list">
+        <li class="p-footer__link">
+          <a href="">法人向けサービスについて</a>
+        </li><!-- /.p-footer__link -->
+        <li class="p-footer__link">
+          <a href="">手軽にためす</a>
+        </li><!-- /.p-footer__link -->
+        <li class="p-footer__link">
+          <a href="">まとめておまかせ</a>
+        </li><!-- /.p-footer__link -->
+        <li class="p-footer__link">
+          <a href="">導入事例</a>
+        </li><!-- /.p-footer__link -->
+      
+      </ul><!-- /.p-footer__nav-list -->
+    </div><!-- /.p-foooter__nav-title -->
+          </div><!-- /.p-footer__nav -->
+
+      <div class="p-foooter__middle">
+        <ul class="p-footer__sns">
+          <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+          <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+          <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+        </ul><!-- /.p-footer__sns -->
+      </div><!-- /.p-foooter__middle --> 
+    
+    <div class="p-footer__bottom">
+      <p class="p-footer__copy">本サイト内は株式会社CLAS様のご協力のもと作成したコーディング用の練習課題です。実在の人物・団体とは関係ありません。</p><!-- /.p-footer__copy -->
+      <p class="p-footer__copyright"><small>&copy;2022 Rich-Life Inc.</small></p><!-- /.p-footer__copyright -->
+    </div><!-- /.p-footer__bottom -->
+  
+  </div><!-- /.footer__container -->
+      </div><!-- /.l-inner -->
+    </footer>
+
+    <!-- jsファイルの読み込み -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="./assets/js/lib/swiper-bundle.min.js" defer></script>
+    <script src="./assets/js/main.js?ver1.0" defer></script>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+@use "../global" as *;
+
+html {
+  @media screen and (max-width: #{px($pc-inner-sum) - 1px}) and (min-width: #{px($breakpoint)}) {
+    font-size: calc(16 / #{$pc-inner-sum} * 100vw);
+  }
+  @media screen and (max-width: #{px($sp-camp) - 1px}) {
+    font-size: calc(16 / #{$sp-camp} * 100vw);
+  }
+}
+
+body {
+  color: $color-text;
+  font-family: $ff;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+  color: inherit;
+
+  @media (hover: hover) {
+    &:hover {
+      cursor: pointer;
+    }
+  }
+}
+
+picture,
+img,
+a,
+span {
+  display: inline-block;
+}
+
+video,
+img,
+svg {
+  width: 100%;
+  height: 100%;
+}
+h2,h3,h4,p {
+  letter-spacing: 0.04em;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  background: none;
+  border: none;
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@media (min-width: px($breakpoint)) {
+  //pcではtelかけられないように
+  a[href*="tel:"] {
+    pointer-events: none;
+    cursor: default;
+    text-decoration: none;
+  }
+}

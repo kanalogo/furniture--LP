@@ -1,0 +1,61 @@
+@use "../../global" as *;
+
+.u-pointer__none {
+  pointer-events: none !important;
+  &--sp {
+    @include mq(sp) {
+      pointer-events: none !important;
+    }
+  }
+  &--pc {
+    @include mq(pc) {
+      pointer-events: none !important;
+    }
+  }
+}
+
+/* 画像全体を拡大する */
+.img-zoom {
+  transition: .4s;
+}
+.img-zoom:hover {
+  scale: 1.1;
+}
+
+/* 画像の一部を拡大する */
+.img-container1,
+.img-container2 {
+  position: relative;
+  display: inline-block;
+}
+.img-base2 {
+  
+}
+.img-magnifier1,
+.img-magnifier2 {
+  position: absolute;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  pointer-events: none;
+  display: none;
+  cursor: pointer;
+}
+.img-magnifier1 img,
+.img-magnifier2 img {
+  position: absolute;
+  width: 1000px; /* 拡大用の画像サイズ */
+  height: auto;
+  transform-origin: top left;
+}
+
+/* 基本スタイル */
+
+img {
+  display: block;
+}
+h2 {
+  margin-top: 3rem;
+}

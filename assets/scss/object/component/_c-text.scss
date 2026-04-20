@@ -1,0 +1,73 @@
+@use "../../global" as *;
+
+.c-heading__Lv2 {
+    font-size: rm(24);
+    line-height: 1.5;
+    font-weight: 700;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+ 
+    
+
+    &::after {
+        content: '';
+        width: 160px;
+        height: 1px;
+        background-color: $color-text;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        translate: -50% -50%;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+
+        @include mq(sp) {
+            top: unset;
+            bottom: calc(50% - 18px);
+          }
+        
+    }
+
+　
+
+    &.--straight {
+       
+        &::after {
+            @include mq(sp) {
+                top: unset;
+                bottom: calc(50% - 0px);
+              }
+        }
+    }
+
+    .heading__en {
+        display: block;
+        font-family: $ff-en;
+        margin-top: 32px;
+        font-weight: 600;
+
+        
+    }
+    span {
+        translate: 0 300%;
+        transition: translate 0.5s ease;
+        
+        &::after {
+          opacity: 0;
+        }
+         }
+         &.is-active
+         { 
+            &::after {
+                opacity: 1;
+              }
+            span {
+          translate: 0;
+          
+          
+        }
+    }
+        
+}

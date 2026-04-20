@@ -1,0 +1,14 @@
+@use "../global" as *;
+
+.l-footer {
+    padding-block: 56px 32px;
+    width: 100%;
+    height: auto;
+    background-color: $color-text;
+    color: #fff;
+
+    @include mq(sp) {
+        padding-block: 32px;
+          
+         }
+}
