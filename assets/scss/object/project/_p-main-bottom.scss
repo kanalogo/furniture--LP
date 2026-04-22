@@ -1,0 +1,357 @@
+@use "../../global" as *;
+
+
+// 特徴
+
+.p-feature {
+    width: 100%;
+    height: auto;
+    padding-block: 80px 50px;
+    position: relative;
+    overflow: hidden;
+
+
+    @include mq(sp) {
+        padding-block: 56px;
+       
+      }
+    
+}
+.p-feature__bg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    
+}
+
+.p-feature__container {
+    display: flex;
+    flex-direction: column;
+    row-gap: 32px;
+    margin-top: 52px;
+}
+.p-feature__item {
+    width: 100%;
+    height: auto;
+    background-color: #fff;
+    box-shadow: 0 4px 4px 0 rgba(0,0,0, 0.25);
+    border-radius: rm(16);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-block: 32px;
+    padding-inline: 106px 103px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+
+    &.is-active {
+     animation: slideShowAnimation  1s ease forwards ;
+    @keyframes  slideShowAnimation {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
+    }
+}
+
+
+    @include mq(sp) {
+        flex-direction: column;
+        align-items: center;
+        padding: 32px 16px;
+        row-gap: 24px;
+
+       
+      }
+
+    &:nth-child(even) {
+        flex-direction: row-reverse;
+
+        @include mq(sp) {
+            flex-direction: column;
+           
+          }
+    }
+    
+}
+
+.p-feature__image {
+    max-width: 446px;
+    width: calc((100%  - 40px) / 2);
+    height: auto;
+    aspect-ratio: 446 / 275;
+
+    @include mq(sp) {
+        width: 100%;
+       
+      }
+}
+
+.p-feature__text-content {
+    width: calc((100%  - 20px) / 2);
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+
+
+    @include mq(sp) {
+        width: 100%;
+       
+      }
+}
+
+.p-feature__copy {
+    display: inline-block;
+    width: fit-content;
+    padding: 4px 16px;
+    background-color: $accent-color2;
+    font-size: rm(20);
+    font-weight: 600;
+    line-height: 1.5;
+    font-family: $ff-en;
+    color: #fff;
+
+}
+
+.p-feature__desc {
+    font-size: rm(24);
+    font-weight: 700;
+    line-height: 1.5;
+    span {
+    font-size: rm(20);
+    display: inline;
+    margin-left: -0.3em;
+    
+    }
+}
+
+.p-feature__text {
+    font-size: rm(16);
+    font-weight: 500;
+    line-height: 1.5;
+    
+   
+}
+
+// 使い方　
+
+.p-how-to-use {
+    width: 100%;
+    height: auto;
+    padding-block: 88px 60px;
+
+      @include mq(sp) {
+       padding-block: 56px;
+       
+      }
+
+    
+}
+
+.p-how-to-use__card-container {
+    margin-top: 72px;
+    display: flex;
+    justify-content: space-between;
+    column-gap: 36px;
+
+    @include mq(sp) {
+        margin-top: 32px;
+        flex-direction: column;
+        row-gap: 32px;
+        
+       
+      }
+}
+
+.p-how-to-use__card {
+    display: flex;
+    flex-direction: column;
+    row-gap: 26px;
+    width: min(286px, calc((100% / 4) - 36px) );
+    height: auto;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+
+    &.is-active {
+     animation: slideShowAnimation  1s ease forwards ;
+    @keyframes  slideShowAnimation {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
+    }
+
+    @include mq(sp) {
+        width: 100%;
+       
+      }
+}
+}
+
+.p-how-to-use__image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+
+    img {
+        object-fit: cover;
+    }
+}
+
+.p-how-to-use__title {
+    font-size: rm(20);
+    font-weight: 700;
+    line-height: 1.5;
+
+    span {
+        display: inline-block;
+        font-size: rm(24);
+        font-weight: 600;
+        color: $accent-color;
+        font-family: $ff-en;
+        margin-right: 24px;
+    }
+
+    & + p {
+        margin-top: 14px;
+    }
+}
+
+.p-how-to-use__text {
+    font-size: rm(16);
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: left;
+}
+
+
+//  よくある質問
+
+.p-faq {
+    width: 100%;
+    height: auto;
+    padding-block: 92px 88px;
+
+    @include mq(sp) {
+    padding-block: 32px;
+       
+      }
+}
+
+.p-faq__list-wrap {
+    margin-block: 51px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
+
+    @include mq(sp) {
+       margin-block: 32px;
+       grid-template-columns: 1fr;
+       row-gap: 0;
+      }
+}
+
+.p-faq__list {
+    
+    border-bottom: 1px solid $color-text;
+    
+}
+
+.p-faq__question,
+.p-faq__answer
+ {
+    padding-block: 32px 22px;
+    padding-inline: 22px 44px;
+    display: flex;
+    column-gap: rm(24);
+    align-items: flex-start;
+    position: relative;
+    flex-wrap: nowrap;
+
+    @include mq(sp) {
+     padding-block: 24px;
+    padding-inline: 0 32px;
+    align-items: center;
+       
+      }
+   
+
+
+    div {
+        font-size: rm(16);
+        font-weight: 500;
+        line-height: 1;
+        color: $accent-color2;
+        display: inline-block;
+        width: fit-content;
+    }
+    
+}
+
+.p-faq__question {
+    @media (hover: hover) {
+        &:hover {
+          cursor: pointer;
+        }
+      }
+   
+    &::before,
+    &::after {
+        content: '';
+        width: 16px;
+        height: 1px;
+        background-color: $color-text;
+        position: absolute;
+        top: 50%;
+        translate: 0 -50%;
+        right: 24px;
+        
+    }
+    &::after {
+        rotate: 90deg;
+        transition: rotate 0.3s ease;
+    } 
+
+    &.is_open {
+        &::after {
+            rotate: 0deg;
+        } 
+    }
+}
+
+.p-faq__answer {
+    display: none;
+}
+
+.p-faq__text,
+.p-faq__title,
+.p-faq__text-list {
+    font-size: rm(16);
+        font-weight: 400;
+        line-height: 1.5;
+        
+}
+
+.p-faq__text-list {
+    margin-left: 1em;
+    li {
+    list-style: decimal;
+    }
+}
+
+.p-over-content {
+    max-width: 100%;
+    height: auto;
+    overflow-x: hidden;
+    pointer-events: none;
+}
+
+

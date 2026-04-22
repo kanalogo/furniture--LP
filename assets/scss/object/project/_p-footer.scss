@@ -50,6 +50,12 @@
     font-size: rm(16);
     font-weight: 500;
     line-height: 1.5;
+
+    @media (hover: hover) {
+        &:hover {
+          opacity: 0.7;
+        }
+    }
     }
 }
 
@@ -60,6 +66,12 @@
 
     li i {
         font-size: rm(24);
+
+        @media (hover: hover) {
+            &:hover {
+              opacity: 0.7;
+            }
+        }
     }
 }
 
