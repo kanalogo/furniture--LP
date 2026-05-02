@@ -124,7 +124,7 @@ window.addEventListener('load',function(){
 
            //カードの文字が下からから出現2
    const slideUpImage2 = document.querySelectorAll('.p-feature__item');
-   if (slideUpImage2) {
+   if (slideUpImage2.length > 0) {
    setTimeout(() => {
     
    
@@ -149,7 +149,7 @@ window.addEventListener('load',function(){
               //カードの文字が下からから出現3
    function animateOnScroll4() {
    const slideUpImage3 = document.querySelectorAll('.p-realization__card');
-   if (slideUpImage3) {
+   if (slideUpImage3.length > 0) {
    setTimeout(() => {
     
    
@@ -172,7 +172,7 @@ window.addEventListener('load',function(){
 
                   //カードの文字が下からから出現3
    const slideUpImage4 = document.querySelectorAll('.p-realization__image');
-   if (slideUpImage4) {
+   if (slideUpImage4.length > 0) {
      slideUpImage4.forEach((item, index) => {
        ScrollTrigger.create({
          trigger: item,
@@ -193,7 +193,7 @@ window.addEventListener('load',function(){
      //カードの文字が右から出現3
      function animateOnScroll5() {
    const slideRightImage = document.querySelectorAll('.p-realization__text-content');
-   if (slideRightImage) {
+   if (slideRightImage.length > 0) {
    slideRightImage.forEach((item, index) => {
      ScrollTrigger.create({
        trigger: item,
@@ -211,7 +211,7 @@ window.addEventListener('load',function(){
   };
 
       const slideUpImage5 = document.querySelectorAll('.p-realization__imageItem');
-      if (slideUpImage5) {
+      if (slideUpImage5.length > 0) {
       slideUpImage5.forEach((item, index) => {
         ScrollTrigger.create({
           trigger: item,
